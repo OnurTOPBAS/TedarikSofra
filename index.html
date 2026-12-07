@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>TedarikSofra | Restoranlar için Tedarikçi Rehberi</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Restoran ve kafeler için tedarikçi bulma, listeleme ve fiyat karşılaştırma platformu." name="description">
+    <meta content="restoran tedarikçi, toptan gıda, tedarikçi rehberi, fiyat karşılaştırma" name="keywords">
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-nav="home" data-base="">
+<a class="skip-link" href="#main">İçeriğe atla</a>
+<div class="container-xxl bg-white p-0">
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"><span class="visually-hidden">Yükleniyor...</span></div>
+    </div>
+    <header id="site-header"></header>
+    <main id="main">
+
+<div class="container-fluid header bg-white p-0" aria-label="Öne çıkan ürünler">
+  <div class="row g-0 align-items-center flex-column-reverse flex-md-row">
+    <div class="col-md-6 p-5 mt-xl-5">
+      <h1 class="display-5 animated fadeIn mb-4">Restoranınız İçin <span class="text-primary">Doğru Tedarikçiyi</span> Bulun</h1>
+      <p class="animated fadeIn mb-4 pb-2">Sebze-meyve, et, süt ürünleri ve kuru gıdada doğrulanmış tedarikçileri listeleyin, fiyat ve teslim sürelerini yan yana karşılaştırın, hangi ürünü kimden alacağınızı kolayca belirleyin.</p>
+      <a href="urun-ara.html" class="btn btn-primary py-3 px-5 me-3 animated fadeIn">Tedarikçi Bul</a>
+      <a href="tedarikciler.html" class="btn btn-outline-primary py-3 px-5 animated fadeIn">Rehberi İncele</a>
+    </div>
+    <div class="col-md-6 animated fadeIn"><div id="heroSlider" class="owl-carousel header-carousel" aria-label="Öne çıkan ürünler (otomatik değişir)"></div></div>
+  </div>
+</div>
+
+<section class="search-band" style="padding:30px 0" aria-label="Hızlı ürün arama">
+  <div class="container">
+    <form id="quickSearch" class="row g-2" role="search">
+      <div class="col-md-5"><label class="visually-hidden" for="quickQ">Ürün adı</label>
+        <input id="quickQ" type="text" list="productNames" class="form-control border-0 py-3" placeholder="Hangi ürünü arıyorsunuz? (örn. domates, antrikot, peynir)"></div>
+      <datalist id="productNames"></datalist>
+      <div class="col-md-4"><label class="visually-hidden" for="quickCat">Kategori</label><select id="quickCat" class="form-select border-0 py-3"></select></div>
+      <div class="col-md-3 d-grid"><button class="btn btn-dark border-0 py-3" type="submit"><i class="fa fa-search me-2" aria-hidden="true"></i>Tedarikçi Bul</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="container-xxl py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:640px">
+      <h2 class="mb-3">Ürün Kategorileri</h2>
+      <p>Mutfağınızın ihtiyacı olan ürünleri kategoriye göre keşfedin, aynı ürünü sunan tedarikçileri karşılaştırın.</p>
+    </div>
+    <div class="row g-4" id="catGrid"></div>
+  </div>
+</section>
+
+<section class="container-xxl py-5 bg-light">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:640px">
+      <h2 class="mb-3">3 Adımda Doğru Tedarikçi</h2>
+      <p>Telefon trafiğine ve fiyat listesi toplamaya son: aradığınız ürünü yazın, fiyatları yan yana görün, tedarikçiyle iletişime geçin.</p>
+    </div>
+    <div class="row g-4 text-center">
+      <div class="col-md-4 wow fadeInUp" data-wow-delay="0.1s"><div class="unit-card p-4"><div class="icon mb-3"><i class="fa fa-search" aria-hidden="true"></i></div><h3 class="h5">1. Ürünü arayın</h3><p class="mb-0">Ürün adını veya kategoriyi seçin; platformdaki tüm doğrulanmış tedarikçiler listelensin.</p></div></div>
+      <div class="col-md-4 wow fadeInUp" data-wow-delay="0.3s"><div class="unit-card p-4"><div class="icon mb-3"><i class="fa fa-balance-scale" aria-hidden="true"></i></div><h3 class="h5">2. Karşılaştırın</h3><p class="mb-0">Fiyat, teslim süresi, asgari sipariş ve tedarikçi puanını tek tabloda görün; en uygun teklif işaretlenir.</p></div></div>
+      <div class="col-md-4 wow fadeInUp" data-wow-delay="0.5s"><div class="unit-card p-4"><div class="icon mb-3"><i class="fa fa-handshake" aria-hidden="true"></i></div><h3 class="h5">3. İletişime geçin</h3><p class="mb-0">Tedarikçi profilinden telefon ve e-posta bilgilerine ulaşın, ürün için doğrudan bilgi veya teklif isteyin.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="container-xxl py-5" id="duyurular">
+  <div class="container">
+    <div class="row g-0 gx-5 align-items-end mb-5">
+      <div class="col-lg-7"><div class="wow slideInLeft" data-wow-delay="0.1s"><h2 class="mb-2">Duyurular, Fırsatlar &amp; Kampanyalar</h2><p class="mb-0">Tedarikçilerden gelen son duyurular. Ayrıntı ve ekleri görmek için karta tıklayın.</p></div></div>
+      <div class="col-lg-5 text-lg-end mt-3 mt-lg-0"><a class="btn btn-primary py-3 px-5" href="duyurular.html">Daha Fazla <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a></div>
+    </div>
+    <div class="row g-4" id="newsGrid"></div>
+  </div>
+</section>
+
+<section class="container-fluid stats-hero py-5 my-5" id="counterBand" aria-label="Platform rakamları">
+  <div class="container py-4">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-4 text-center text-lg-start"><h2 class="text-white mb-3">Rakamlarla TedarikSofra</h2><a href="rakamlarla.html" class="btn btn-primary py-3 px-4">Grafikleri İncele</a></div>
+      <div class="col-sm-4 col-lg-2 offset-lg-1"><div class="stat-box"><div class="num"><span id="cntSup" data-count="0">0</span></div><div class="lbl">Doğrulanmış tedarikçi</div></div></div>
+      <div class="col-sm-4 col-lg-2"><div class="stat-box"><div class="num"><span id="cntProd" data-count="0">0</span></div><div class="lbl">Listelenen ürün</div></div></div>
+      <div class="col-sm-4 col-lg-2"><div class="stat-box"><div class="num"><span id="cntCity" data-count="0">0</span></div><div class="lbl">Şehir</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="container-xxl py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:640px"><h2 class="mb-3">En Yüksek Puanlı Tedarikçiler</h2><p>Restoranların değerlendirmelerine göre öne çıkan firmalar.</p></div>
+    <div class="row g-4" id="topSuppliers"></div>
+    <div class="text-center mt-5"><a href="tedarikciler.html" class="btn btn-outline-primary py-3 px-5">Tüm Tedarikçileri Gör</a></div>
+  </div>
+</section>
+
+<section class="container-xxl py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:640px"><h2 class="mb-3">Restoranlar Ne Diyor?</h2><p>Platformu kullanan işletmelerden geri bildirimler (örnek metinlerdir).</p></div>
+    <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
+      <div class="testimonial-item"><div class="border rounded p-4 bg-white"><p>Haftalık sebze siparişi için üç firmayı tek tek aramak yerine fiyatları yan yana gördük; ayda ortalama %12 tasarruf ettik.</p><div class="d-flex align-items-center"><div class="initial-badge flex-shrink-0" aria-hidden="true">EY</div><div class="ps-3"><h3 class="h6 fw-bold mb-1">Elif Yıldız</h3><small>Lezzet Durağı Restoran, İzmit</small></div></div></div></div>
+      <div class="testimonial-item"><div class="border rounded p-4 bg-white"><p>Et tedarikçisinin teslim süresi ve sertifikaları profilinde net yazıyor. Denetimde belge aramak artık çok kolay.</p><div class="d-flex align-items-center"><div class="initial-badge flex-shrink-0" aria-hidden="true">MK</div><div class="ps-3"><h3 class="h6 fw-bold mb-1">Mehmet Kaya</h3><small>Kaya Cafe &amp; Bistro, Gebze</small></div></div></div></div>
+      <div class="testimonial-item"><div class="border rounded p-4 bg-white"><p>Ürün arama sayfasında aynı ürünü sunan firmaların fiyatını yan yana görmek, kimden alacağımıza karar vermeyi çok kolaylaştırdı.</p><div class="d-flex align-items-center"><div class="initial-badge flex-shrink-0" aria-hidden="true">SA</div><div class="ps-3"><h3 class="h6 fw-bold mb-1">Selin Arslan</h3><small>Sofra Ocakbaşı, Sakarya</small></div></div></div></div>
+      <div class="testimonial-item"><div class="border rounded p-4 bg-white"><p>Duyurular sayesinde kampanyaları kaçırmıyoruz. Peynir tedarikçimizin hafta sonu fırsatını buradan öğrendik.</p><div class="d-flex align-items-center"><div class="initial-badge flex-shrink-0" aria-hidden="true">KA</div><div class="ps-3"><h3 class="h6 fw-bold mb-1">Kerem Aydın</h3><small>Pastane Kerem, İstanbul</small></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="container-xxl py-5">
+  <div class="container"><div class="bg-light rounded p-3"><div class="bg-white rounded p-4" style="border:1px dashed rgba(0,185,142,.4)"><div class="row g-5 align-items-center">
+    <div class="col-lg-10 mx-auto text-center"><div class="mb-4"><h2 class="mb-3">Tedarikçi misiniz? Listemize katılın</h2><p>Doğrulama sürecini tamamlayın; ürünleriniz yüzlerce restoranın arama sonuçlarında görünsün.</p></div>
+      <a href="iletisim.html" class="btn btn-primary py-3 px-5 me-2 mb-2">Başvuru Yap</a><a href="hakkimizda.html" class="btn btn-outline-primary py-3 px-5">Hakkımızda</a></div>
+  </div></div></div></div>
+</section>
+
+    </main>
+    <div id="site-footer"></div>
+</div>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lib/wow/wow.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/waypoints/waypoints.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

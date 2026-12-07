@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Mesajlar | TedarikSofra Yönetim</title>
+<link href="../img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+<link href="../css/bootstrap.min.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="admin-body" data-admin="messages" data-base="../">
+<a class="skip-link" href="#main">İçeriğe atla</a>
+<div class="container-fluid"><div class="row">
+<aside id="adminSide" class="col-lg-2 admin-side p-3" aria-label="Yönetim kenar çubuğu"></aside>
+<main id="main" class="col-lg-10 p-4">
+
+<h1 class="h3 mb-4">Mesajlar</h1>
+<p class="text-muted">İletişim sayfasındaki şikayet/öneri formundan ve ürün sayfalarındaki teklif taleplerinden gelen kayıtlar. Gerçek yayında bu mesajlar müşteri ilişkileri temsilcisine e-posta ile iletilir.</p>
+<div class="admin-card"><div class="table-responsive"><table class="table align-middle mb-0"><caption class="visually-hidden">Gelen mesajlar</caption>
+<thead><tr><th scope="col">Tarih</th><th scope="col">Gönderen</th><th scope="col">Tür</th><th scope="col">Başlık</th><th scope="col"><span class="visually-hidden">İşlemler</span></th></tr></thead><tbody id="msgBody"></tbody></table></div></div>
+<div class="modal fade" id="msgModal" tabindex="-1" aria-labelledby="msgTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+<div class="modal-header"><div><h2 class="modal-title h5" id="msgTitle"></h2><small class="text-muted" id="msgMeta"></small></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button></div>
+<div class="modal-body"><p id="msgText" style="white-space:pre-wrap"></p></div>
+<div class="modal-footer"><a class="btn btn-primary" id="msgReply" href="#"><i class="fa fa-reply me-2" aria-hidden="true"></i>E-postayla yanıtla</a><button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Kapat</button></div>
+</div></div></div>
+
+</main></div></div>
+<div id="adminToast" class="d-none" role="status" aria-live="polite"></div>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/cards.js"></script>
+<script src="../js/admin.js?v=2"></script>
+</body></html>

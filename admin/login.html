@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Giriş | TedarikSofra Yönetim</title>
+<link href="../img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+<link href="../css/bootstrap.min.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="admin-body" data-admin="login" data-base="../">
+<a class="skip-link" href="#main">İçeriğe atla</a>
+
+<main id="main" class="d-flex align-items-center justify-content-center min-vh-100 p-3">
+<div class="admin-card" style="max-width:420px;width:100%">
+  <div class="text-center mb-4"><span class="brand-mark d-inline-flex mb-2" style="width:56px;height:56px;border-radius:14px;background:var(--primary);color:#fff;align-items:center;justify-content:center;font-size:24px"><i class="fa fa-utensils" aria-hidden="true"></i></span>
+  <h1 class="h3">Yönetim Paneli</h1><p class="text-muted small mb-0">Duyuru, ürün ve tedarikçi içeriklerini yönetin.</p></div>
+  <div id="loginErr" class="alert alert-danger d-none" role="alert" tabindex="-1">Kullanıcı adı veya parola hatalı.</div>
+  <form id="loginForm">
+    <div class="mb-3"><label class="form-label" for="user">Kullanıcı adı</label><input class="form-control" id="user" name="user" autocomplete="username" required></div>
+    <div class="mb-3"><label class="form-label" for="pass">Parola</label><input class="form-control" id="pass" name="pass" type="password" autocomplete="current-password" required></div>
+    <button class="btn btn-primary w-100 py-2" type="submit">Giriş yap</button>
+  </form>
+  <button type="button" id="demoLogin" class="btn btn-outline-primary w-100 py-2 mt-2">Demo bilgileriyle gir</button>
+  <div class="alert alert-info small mt-3 mb-0"><strong>Demo bilgisi:</strong> kullanıcı <code>admin</code>, parola <code>admin123</code>. Bu proje sunucu kodu içermediği için giriş yalnızca arayüz gösterimidir.</div>
+  <p class="text-center mt-3 mb-0"><a href="../index.html">&larr; Siteye dön</a></p>
+</div></main><div id="adminToast" class="d-none" role="status" aria-live="polite"></div>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/cards.js"></script>
+<script src="../js/admin.js?v=2"></script>
+<script>document.getElementById("demoLogin").addEventListener("click",function(){try{sessionStorage.setItem("ts_admin","1")}catch(e){}window.name="ts_ts_admin=1";location.href="index.html";});</script>
+</body></html>

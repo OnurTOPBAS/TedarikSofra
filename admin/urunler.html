@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Ürünler | TedarikSofra Yönetim</title>
+<link href="../img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+<link href="../css/bootstrap.min.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="admin-body" data-admin="products" data-base="../">
+<a class="skip-link" href="#main">İçeriğe atla</a>
+<div class="container-fluid"><div class="row">
+<aside id="adminSide" class="col-lg-2 admin-side p-3" aria-label="Yönetim kenar çubuğu"></aside>
+<main id="main" class="col-lg-10 p-4">
+
+<div class="d-flex justify-content-between align-items-center mb-4"><h1 class="h3 mb-0">Ürünler</h1><button class="btn btn-primary" id="addProd"><i class="fa fa-plus me-2" aria-hidden="true"></i>Yeni ürün</button></div>
+<div class="admin-card"><div class="table-responsive"><table class="table align-middle mb-0"><caption class="visually-hidden">Ürün listesi</caption>
+<thead><tr><th scope="col">Ürün</th><th scope="col">Kategori</th><th scope="col">Tedarikçi</th><th scope="col">Fiyat</th><th scope="col">Slider</th><th scope="col"><span class="visually-hidden">İşlemler</span></th></tr></thead><tbody id="prodBody"></tbody></table></div></div>
+<div class="modal fade" id="prodModal" tabindex="-1" aria-labelledby="prodModalTitle" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+<form id="prodForm" novalidate>
+<div class="modal-header"><h2 class="modal-title h5" id="prodModalTitle">Yeni ürün</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button></div>
+<div class="modal-body"><input type="hidden" id="pId">
+<div class="row g-3">
+ <div class="col-md-6"><label class="form-label" for="pName">Ürün adı</label><input class="form-control" id="pName" required></div>
+ <div class="col-md-3"><label class="form-label" for="pCat">Kategori</label><select class="form-select" id="pCat"></select></div>
+ <div class="col-md-3"><label class="form-label" for="pSup">Tedarikçi</label><select class="form-select" id="pSup" required></select></div>
+ <div class="col-md-3"><label class="form-label" for="pPrice">Fiyat (₺)</label><input class="form-control" id="pPrice" type="number" min="0" step="0.01" required></div>
+ <div class="col-md-3"><label class="form-label" for="pUnit">Birim</label><input class="form-control" id="pUnit" placeholder="kg" required></div>
+ <div class="col-md-3"><label class="form-label" for="pMin">Min. sipariş</label><input class="form-control" id="pMin" placeholder="20 kg" required></div>
+ <div class="col-md-3"><label class="form-label" for="pDays">Teslim (gün)</label><input class="form-control" id="pDays" type="number" min="0" max="30" required></div>
+ <div class="col-md-6"><label class="form-label" for="pOrigin">Menşei</label><input class="form-control" id="pOrigin" required></div>
+ <div class="col-md-6 d-flex align-items-end"><div class="form-check"><input class="form-check-input" type="checkbox" id="pFeat"><label class="form-check-label" for="pFeat">Ana sayfa slider'ında göster</label></div></div>
+ <div class="col-md-6"><label class="form-label" for="pImg">Görsel (hazır)</label><select class="form-select" id="pImg"></select></div>
+ <div class="col-md-6"><label class="form-label" for="pFile">veya görsel yükle (maks. 300 KB)</label><input class="form-control" id="pFile" type="file" accept="image/*"></div>
+ <div class="col-12"><label class="form-label" for="pDesc">Açıklama</label><textarea class="form-control" id="pDesc" rows="3" required></textarea></div>
+ <div class="col-12"><label class="form-label" for="pFeatures">Özellikler (her satıra bir tane)</label><textarea class="form-control" id="pFeatures" rows="3"></textarea></div>
+</div></div>
+<div class="modal-footer"><button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Vazgeç</button><button type="submit" class="btn btn-primary">Kaydet</button></div>
+</form></div></div></div>
+
+</main></div></div>
+<div id="adminToast" class="d-none" role="status" aria-live="polite"></div>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/cards.js"></script>
+<script src="../js/admin.js?v=2"></script>
+</body></html>

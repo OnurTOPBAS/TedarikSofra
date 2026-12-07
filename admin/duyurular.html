@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Duyurular | TedarikSofra Yönetim</title>
+<link href="../img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+<link href="../css/bootstrap.min.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="admin-body" data-admin="announcements" data-base="../">
+<a class="skip-link" href="#main">İçeriğe atla</a>
+<div class="container-fluid"><div class="row">
+<aside id="adminSide" class="col-lg-2 admin-side p-3" aria-label="Yönetim kenar çubuğu"></aside>
+<main id="main" class="col-lg-10 p-4">
+
+<div class="d-flex justify-content-between align-items-center mb-4"><h1 class="h3 mb-0">Duyurular</h1><button class="btn btn-primary" id="addNews"><i class="fa fa-plus me-2" aria-hidden="true"></i>Yeni duyuru</button></div>
+<div class="admin-card"><div class="table-responsive"><table class="table align-middle mb-0"><caption class="visually-hidden">Duyuru listesi (yeniden eskiye)</caption>
+<thead><tr><th scope="col">Tarih</th><th scope="col">Başlık</th><th scope="col">Tür</th><th scope="col">Ekler</th><th scope="col"><span class="visually-hidden">İşlemler</span></th></tr></thead><tbody id="newsBody"></tbody></table></div></div>
+<div class="modal fade" id="newsEditModal" tabindex="-1" aria-labelledby="newsModalTitleAdmin" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+<form id="newsForm" novalidate>
+<div class="modal-header"><h2 class="modal-title h5" id="newsModalTitleAdmin">Yeni duyuru</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button></div>
+<div class="modal-body"><input type="hidden" id="nId">
+<div class="row g-3">
+ <div class="col-md-8"><label class="form-label" for="nTitle">Başlık</label><input class="form-control" id="nTitle" required maxlength="140"></div>
+ <div class="col-md-4"><label class="form-label" for="nType">Tür</label><select class="form-select" id="nType"><option>Duyuru</option><option>Kampanya</option><option>Fırsat</option></select></div>
+ <div class="col-md-4"><label class="form-label" for="nDate">Tarih</label><input class="form-control" id="nDate" type="date" required></div>
+ <div class="col-md-8"><label class="form-label" for="nSummary">Kısa özet (kartta görünür)</label><input class="form-control" id="nSummary" maxlength="200"></div>
+ <div class="col-12"><label class="form-label" for="nContent">İçerik</label><textarea class="form-control" id="nContent" rows="6" required></textarea><div class="form-text">Paragraflar için satır boşluğu bırakın.</div></div>
+ <div class="col-12"><div class="file-drop"><h3 class="h6 mb-3"><i class="fa fa-paperclip me-2" aria-hidden="true"></i>Dosya ekleri</h3>
+  <div class="row g-3">
+   <div class="col-md-4"><label class="form-label" for="nImage"><i class="fa fa-file-image text-primary me-1" aria-hidden="true"></i>Resim</label><input class="form-control" id="nImage" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></div>
+   <div class="col-md-4"><label class="form-label" for="nPdf"><i class="fa fa-file-pdf text-primary me-1" aria-hidden="true"></i>PDF</label><input class="form-control" id="nPdf" type="file" accept="application/pdf,.pdf"></div>
+   <div class="col-md-4"><label class="form-label" for="nWord"><i class="fa fa-file-word text-primary me-1" aria-hidden="true"></i>Word belgesi</label><input class="form-control" id="nWord" type="file" accept=".doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></div>
+  </div>
+  <div class="mt-3" id="keepFiles" aria-label="Mevcut ekler"></div>
+  <p class="small text-muted mb-0 mt-2">Demo: 300 KB altı dosyalar tarayıcıda saklanır ve duyuru penceresinde indirilebilir. Gerçek sistemde dosyalar sunucuya/CMS'e yüklenir.</p></div></div>
+</div></div>
+<div class="modal-footer"><button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Vazgeç</button><button type="submit" class="btn btn-primary">Yayınla</button></div>
+</form></div></div></div>
+
+</main></div></div>
+<div id="adminToast" class="d-none" role="status" aria-live="polite"></div>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/cards.js"></script>
+<script src="../js/admin.js?v=2"></script>
+</body></html>

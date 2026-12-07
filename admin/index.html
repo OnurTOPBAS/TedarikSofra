@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Genel Bakış | TedarikSofra Yönetim</title>
+<link href="../img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+<link href="../css/bootstrap.min.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="admin-body" data-admin="dashboard" data-base="../">
+<a class="skip-link" href="#main">İçeriğe atla</a>
+<div class="container-fluid"><div class="row">
+<aside id="adminSide" class="col-lg-2 admin-side p-3" aria-label="Yönetim kenar çubuğu"></aside>
+<main id="main" class="col-lg-10 p-4">
+
+<h1 class="h3 mb-4">Genel Bakış</h1>
+<div class="row g-3 mb-4">
+  <div class="col-6 col-xl-3"><div class="admin-card admin-kpi"><div class="small text-muted">Tedarikçi</div><div class="num" id="kSup">0</div></div></div>
+  <div class="col-6 col-xl-3"><div class="admin-card admin-kpi"><div class="small text-muted">Ürün</div><div class="num" id="kProd">0</div></div></div>
+  <div class="col-6 col-xl-3"><div class="admin-card admin-kpi"><div class="small text-muted">Duyuru</div><div class="num" id="kNews">0</div></div></div>
+  <div class="col-6 col-xl-3"><div class="admin-card admin-kpi"><div class="small text-muted">Okunmamış mesaj</div><div class="num" id="kMsg">0</div></div></div>
+</div>
+<div class="row g-3 mb-4">
+  <div class="col-lg-5"><div class="admin-card"><h2 class="h6">Kategoriye göre ürün sayısı</h2><div style="height:280px"><canvas id="dCat" role="img" aria-label="Kategoriye göre ürün dağılımı"></canvas></div></div></div>
+  <div class="col-lg-7"><div class="admin-card"><h2 class="h6">Kategoriye göre ortalama birim fiyat</h2><div style="height:280px"><canvas id="dAvg" role="img" aria-label="Kategoriye göre ortalama fiyat"></canvas></div></div></div>
+</div>
+<div class="admin-card"><div class="d-flex justify-content-between align-items-center mb-2"><h2 class="h6 mb-0">Son mesajlar</h2><a href="mesajlar.html">Tümü</a></div><ul class="list-group list-group-flush" id="dMsgs"></ul></div>
+
+</main></div></div>
+<div id="adminToast" class="d-none" role="status" aria-live="polite"></div>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/cards.js"></script>
+<script src="../js/admin.js?v=2"></script>
+</body></html>
